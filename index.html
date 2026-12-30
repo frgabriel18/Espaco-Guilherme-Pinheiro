@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta name="robots" content="noindex, nofollow" />
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Guilherme Pinheiro | Espaço de Bem-Estar</title
+  ><link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./admin.css" />
+  <meta name="theme-color" content="#203b33" />
+  <meta
+    name="description"
+    content="Conheça o espaço de Guilherme Pinheiro e experimente a agenda de massagens em modo demonstração."
+  />
+  <link rel="icon" href="./image/icon192.png" />
+  <link rel="apple-touch-icon" href="./image/icon192.png" />
+  <script>
+    if (location.protocol !== "file:") {
+      const manifest = document.createElement("link");
+      manifest.rel = "manifest";
+      manifest.href = "./manifest.webmanifest";
+      document.head.append(manifest);
+      if ("serviceWorker" in navigator)
+        navigator.serviceWorker.register("./sw.js").catch(console.warn);
+    }
+  </script>
+  <div id="root"></div>
+  <script src="./js/site.js"></script>
+</html>

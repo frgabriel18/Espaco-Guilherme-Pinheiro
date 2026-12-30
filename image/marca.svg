@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="-10 -11 70 70"><rect x="-10" y="-11" width="70" height="70" fill="#203b33"/><g fill="none" stroke="#ebcc94" stroke-width="1.6">
+        <path d="M3 30Q18 25 31 31T48 30M6 35Q17 31 29 36T45 35M13 40Q21 39 31 42M14 27a11 11 0 0 1 22 0" />
+<path d='M25 5V12' transform='rotate(-80 25 27)'/>
+<path d='M25 5V12' transform='rotate(-64 25 27)'/>
+<path d='M25 5V12' transform='rotate(-48 25 27)'/>
+<path d='M25 5V12' transform='rotate(-32 25 27)'/>
+<path d='M25 5V12' transform='rotate(-16 25 27)'/>
+<path d='M25 5V12' transform='rotate(0 25 27)'/>
+<path d='M25 5V12' transform='rotate(16 25 27)'/>
+<path d='M25 5V12' transform='rotate(32 25 27)'/>
+<path d='M25 5V12' transform='rotate(48 25 27)'/>
+<path d='M25 5V12' transform='rotate(64 25 27)'/>
+<path d='M25 5V12' transform='rotate(80 25 27)'/>
+</g></svg>
